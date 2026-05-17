@@ -1,0 +1,14 @@
+{
+  "/home/page": "app/home/page.js",
+  "/report/page": "app/report/page.js",
+  "/card/page": "app/card/page.js",
+  "/jars/page": "app/jars/page.js",
+  "/card/history/page": "app/card/history/page.js",
+  "/coming-soon/page": "app/coming-soon/page.js",
+  "/jars/[id]/page": "app/jars/[id]/page.js",
+  "/jars/[id]/deposit/page": "app/jars/[id]/deposit/page.js",
+  "/card/topup/page": "app/card/topup/page.js",
+  "/account/page": "app/account/page.js",
+  "/onboarding/fixed/page": "app/onboarding/fixed/page.js",
+  "/card/shopee/page": "app/card/shopee/page.js"
+}

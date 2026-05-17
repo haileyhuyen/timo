@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+html,
+body {
+  height: 100%;
+  background-color: #e9ecf2;
+  color: #0f1419;
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font-family: inherit;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #00b14f 0%, #00d964 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-hero-gradient {
+  background: linear-gradient(160deg, #e8faef 0%, #ffffff 70%);
+}
+
+.bg-primary-gradient {
+  background: linear-gradient(135deg, #00b14f 0%, #00d964 100%);
+}
+
+/* Tap-able row */
+.tap-row {
+  transition: background-color 120ms ease;
+}
+.tap-row:active {
+  background-color: rgba(0, 0, 0, 0.04);
+}
